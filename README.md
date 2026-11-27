@@ -1,6 +1,9 @@
 # 💫 About Me:
-I am Shubham Shinde, a third-year IT student at Sanjivani College of Engineering, passionate about MERN Stack Development.<br>I have experience working with React, JavaScript, MySQL, and Team Leadership.
-
+I am Shubham Shinde, Software Developer with hands-on experience in building scalable web applications, backend systems, REST APIs, and mobile
+applications. Proficient in Node.js, Express.js, NestJS, TypeScript, React, React Native,MongoDB and PostgreSQL. Experienced in
+authentication, database design, SaaS development, AI integrations, asynchronous processing, and third-party service
+integrations. Contributed to real-world product development across SaaS, healthcare analytics, business management, and
+automotive technology domains. Passionate about developing secure, reliable, and efficient software solutions.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/shubham-shinde4550) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shindeshubham4550@gmail.com) 
